@@ -1,0 +1,54 @@
+{
+  "hotels": [
+    {
+      "name": "Hotel Aurora Central",
+      "nightly": 180,
+      "fees": 18,
+      "tax_pct": 12,
+      "distance_km": 0.4,
+      "rating": 4.6,
+      "breakfast": true,
+      "free_cancel_days": 3
+    },
+    {
+      "name": "Pousada Vista Mar",
+      "nightly": 140,
+      "fees": 10,
+      "tax_pct": 10,
+      "distance_km": 1.2,
+      "rating": 4.3,
+      "breakfast": true,
+      "free_cancel_days": 7
+    },
+    {
+      "name": "Airport Sleep Inn",
+      "nightly": 95,
+      "fees": 30,
+      "tax_pct": 15,
+      "distance_km": 8.5,
+      "rating": 3.9,
+      "breakfast": false,
+      "free_cancel_days": -1
+    },
+    {
+      "name": "Boutique Jardim",
+      "nightly": 260,
+      "fees": 25,
+      "tax_pct": 12,
+      "distance_km": 0.8,
+      "rating": 4.9,
+      "breakfast": true,
+      "free_cancel_days": 5
+    },
+    {
+      "name": "Budget Stay Rodovia",
+      "nightly": 75,
+      "fees": 5,
+      "tax_pct": 10,
+      "distance_km": 4.2,
+      "rating": 3.6,
+      "breakfast": false,
+      "free_cancel_days": 1
+    }
+  ]
+}
